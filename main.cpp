@@ -13,4 +13,5 @@ int main() {
     std::cout << calculateTotal(100.0, 2) << '\n';
     std::cout << calculateTotal(200.0, 5) << '\n';
     return 0;
+    cout<<"Project ended\n";
 }
